@@ -1,27 +1,56 @@
-# 🚗 Bama Automotive Market Analysis
+# 🚗 Bama Community Car Listings | Power BI Dashboard
 
-## 📌 Project Overview
-This project analyzes automotive marketplace data to uncover pricing patterns, brand performance, model-year impact, and market segmentation trends.
+## 📌 Overview
+This Power BI dashboard analyzes community car listing data from Bama to uncover pricing behavior, vehicle segmentation patterns, and geographic distribution across the market.
 
-## 🎯 Objectives
-- Identify key drivers of vehicle pricing
-- Analyze brand and model distribution
-- Detect pricing outliers
-- Understand market behavior patterns
-
-## 📊 Key Insights
-- Model year significantly impacts vehicle price
-- Certain brands dominate market share
-- Price distribution reveals segmentation clusters
-- Market shows clear price stratification
-
-## 🛠 Tools Used
-- Python (Pandas, NumPy)
-- Matplotlib / Seaborn
-- Exploratory Data Analysis (EDA)
-
-## 💼 Business Value
-Insights from this analysis can support pricing strategy, resale valuation, and competitive positioning in the automotive market.
+The objective is to transform raw marketplace listings into actionable business insights.
 
 ---
+
+## 🎯 Key Questions Answered
+- What is the average and median vehicle price?
+- How does model year impact pricing?
+- What is the relationship between mileage and price?
+- Which transmission and fuel types dominate the market?
+- How are listings distributed geographically?
+- What market segments exist based on price ranges?
+
+---
+
+## 📊 Key KPIs
+- Average Price
+- Median Price
+- Total Listings
+- Average Mileage
+
+---
+
+## 📈 Dashboard Pages
+1. Overview – High-level KPIs and price distribution insights
+2. Listings Analysis – Breakdown by year, transmission, fuel type, and mileage
+3. Map View – Geographic listing concentration
+4. Market Segmentation – Price tier and body type segmentation
+
+---
+
+## 🛠 Tools & Skills Demonstrated
+- Power BI
+- Data Modeling
+- DAX Measures
+- KPI Design
+- Interactive Slicers
+- Market Segmentation
+- Business Insight Extraction
+
+---
+
+## 💼 Business Value
+This dashboard supports:
+- Fair price estimation
+- Market concentration analysis
+- Pricing strategy insights
+- Vehicle segmentation analysis
+
+---
+
 Author: Alireza Mahdavimehr
